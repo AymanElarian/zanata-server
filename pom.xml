@@ -83,7 +83,7 @@
     <!--
          NB: JBoss EAP 6.4.0 has 4.2.18.Final-redhat-2
     -->
-    <hibernate.version>4.2.19.Final</hibernate.version>
+    <hibernate.version>5.2.18.Final</hibernate.version>
     <hibernate.search.scope>compile</hibernate.search.scope>
     <!-- Hibernate Search 4.4.x is for Hibernate Core 4.2.x:
      http://in.relation.to/Bloggers/HibernateSearchWeekendReleasesFromBothMaintenanceBranches
@@ -92,7 +92,7 @@
     <hibernate.search.version>4.4.4.Final</hibernate.search.version>
     <hibernate.entitymanager.version>${hibernate.version}</hibernate.entitymanager.version>
     <war_bundles_jsf_impl>false</war_bundles_jsf_impl>
-    <hibernate.validator.version>4.3.2.Final</hibernate.validator.version>
+    <hibernate.validator.version>6.2.0.Final</hibernate.validator.version>
 
     <!-- controls concordion output location-->
     <concordion.output.dir>${project.build.directory}/concordion</concordion.output.dir>
@@ -203,7 +203,7 @@
       <dependency>
         <groupId>org.yaml</groupId>
         <artifactId>snakeyaml</artifactId>
-        <version>1.13</version>
+        <version>2.0</version>
       </dependency>
 
       <dependency>
@@ -287,7 +287,7 @@
       <dependency>
         <groupId>dom4j</groupId>
         <artifactId>dom4j</artifactId>
-        <version>1.6.1</version>
+        <version>1.6.1-jboss</version>
         <scope>provided</scope>
         <exclusions>
           <exclusion>
@@ -485,7 +485,7 @@
       <dependency>
         <groupId>org.jboss.xnio</groupId>
         <artifactId>xnio-api</artifactId>
-        <version>3.2.3.Final</version>
+        <version>3.8.14.Final</version>
       </dependency>
 
       <dependency>
@@ -545,7 +545,7 @@
       <dependency>
         <groupId>org.liquibase</groupId>
         <artifactId>liquibase-core</artifactId>
-        <version>3.3.4</version>
+        <version>4.8.0</version>
       </dependency>
 
       <dependency>
@@ -733,12 +733,12 @@
       <dependency>
           <groupId>com.google.protobuf</groupId>
           <artifactId>protobuf-java</artifactId>
-          <version>2.4.1</version>
+          <version>3.25.5</version>
       </dependency>
       <dependency>
         <groupId>com.h2database</groupId>
         <artifactId>h2</artifactId>
-        <version>1.4.180</version>
+        <version>2.2.220</version>
       </dependency>
       <dependency>
         <groupId>com.ibm.icu</groupId>
