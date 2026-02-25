@@ -151,14 +151,14 @@
     <dependency>
       <groupId>org.assertj</groupId>
       <artifactId>assertj-core</artifactId>
-      <version>1.6.0</version>
+      <version>3.27.7</version>
       <scope>test</scope>
     </dependency>
 
     <dependency>
       <groupId>commons-beanutils</groupId>
       <artifactId>commons-beanutils</artifactId>
-      <version>1.9.1</version>
+      <version>1.11.0</version>
       <exclusions>
         <exclusion>
           <groupId>commons-logging</groupId>
